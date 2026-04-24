@@ -1,0 +1,21 @@
+name: donate
+version: '1.0'
+main: net.tutla.donate.Donate
+api-version: '1.21.11'
+authors: [ TutlaMC ]
+description: skibidi
+website: https://tutla.net
+commands:
+  donate:
+    description: Show donate link
+    usage: /donate
+
+  setdonate:
+    description: Set donate link
+    usage: /setdonate <url>
+    permission: donate.admin
+
+  setdonatemessage:
+    description: Set donate message
+    usage: /setdonatemessage <message>
+    permission: donate.admin
